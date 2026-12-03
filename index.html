@@ -25,7 +25,7 @@
     <ul>
         <li>the <strong>UltraIPTV mobile app</strong>, used by end users to load and watch IPTV playlists,</li>
         <li>the <strong>UltraIPTV Provider Portal</strong>, used by IPTV list providers to sign in, manage customers, assign playlists, and control device access, and</li>
-        <li><a href="#lg-webos">UltraIPTV for LG webOS TV</a>, published by Elektor18 under app ID <code>com.robertsz.iptv</code>. Section 12 describes the data practices of the FREE TV releases 1.0.0 through 1.0.2.</li>
+        <li><a href="#lg-webos">UltraIPTV for LG webOS TV</a>, published by Elektor18 under app ID <code>com.robertsz.iptv</code>. Section 12 describes the data practices of the FREE TV releases 1.0.0 through 1.0.4.</li>
     </ul>
 
     <h2>2. Data Collection in the Mobile App</h2>
@@ -82,11 +82,11 @@
     <section id="lg-webos" aria-labelledby="lg-webos-title">
       <h2 id="lg-webos-title">12. UltraIPTV for LG webOS TV (FREE)</h2>
       <h3>Data on your television</h3>
-      <p>The TV app uses your M3U playlist or Xtream account to load your library and play content. It saves your source addresses, playlist text if pasted, Xtream login and password if entered, settings, favorites, viewing history and playback progress on your TV. It also keeps a local catalog and programme guide cache and playback diagnostics. The app stores credentials in its local application storage without adding encryption.</p>
-      <p>In version 1.0.2, the Video player can open videos and photos from HTTP or HTTPS addresses you enter, including a playlist hosted on your computer or NAS. Media addresses, library entries and viewing progress are stored in the app on your TV. The TV requests files directly from the servers you select.</p>
+      <p>The TV app uses your own M3U playlist to load your library and play content. It saves your source addresses, playlist text if pasted, settings, favorites, viewing history and playback progress on your TV. Version 1.0.4 supports M3U import only. The app also keeps a local catalog, programme guide cache and playback diagnostics. It stores playlist URLs, which can include credentials or access tokens, in its local application storage without adding encryption. Earlier test versions also stored Xtream login details when entered.</p>
+      <p>In versions 1.0.2 through 1.0.4, the Video player can open videos and photos from HTTP or HTTPS addresses you enter, including a playlist hosted on your computer or NAS. Media addresses, library entries and viewing progress are stored in the app on your TV. The TV requests files directly from the servers you select.</p>
 
       <h3>Connections to your sources</h3>
-      <p>Your TV connects directly to the playlist, IPTV and programme guide servers you configure and to servers that host media and artwork referenced by your source. Those servers receive your TV connection's IP address and the requests needed to load and play the content. Your Xtream provider receives the credentials needed to access your account. Playlist and media URLs may include access tokens. Use HTTPS URLs when your provider supports them because plain HTTP does not encrypt data in transit.</p>
+      <p>Your TV connects directly to the playlist, IPTV and programme guide servers you configure and to servers that host media and artwork referenced by your source. Those servers receive your TV connection's IP address and the requests needed to load and play the content. When using an earlier Xtream-enabled test build, your Xtream provider receives the credentials needed to access your account. Playlist and media URLs may include access tokens. Use HTTPS URLs when your provider supports them because plain HTTP does not encrypt data in transit.</p>
       <p>Data saved by the app stays on the television where it is installed. External providers may process requests in countries where they operate their servers. Their privacy policies describe their storage, retention and logging.</p>
       <p>The TV app does not automatically send your credentials, viewing history or diagnostics to Elektor18. The FREE releases covered here use no advertising SDK, third-party analytics, publisher account, cloud sync or payment service. The practices described above for the mobile app and Provider Portal are separate from those of these TV releases.</p>
 
